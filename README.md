@@ -2,19 +2,50 @@
 <img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
 </div>
 
-# Run and deploy your AI Studio app
+# React Wordle Game
 
-This contains everything you need to run your app locally.
+A Wordle-style word guessing game developed using React and Vite as a university project.
 
-View your app in AI Studio: https://ai.studio/apps/304f43f9-b66e-483f-a015-ad23f4894538
+## Features
 
-## Run Locally
+- 6 attempts to guess a 5-letter word
+- Interactive 6 × 5 game board
+- Physical keyboard support
+- Virtual on-screen keyboard
+- Green, yellow, and gray feedback
+- Correct handling of repeated letters
+- Win and lose conditions
+- Game restart functionality
 
-**Prerequisites:**  Node.js
+## Technologies Used
 
+- React
+- JavaScript
+- CSS
+- Vite
 
-1. Install dependencies:
+## Installation and Setup
+
+1. Clone or download the repository.
+2. Open the project folder in a terminal.
+3. Install dependencies:
+
    `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
+
+4. Start the development server:
+
    `npm run dev`
+
+5. Open the local URL displayed in the terminal.
+
+## Build
+
+To generate a production build:
+
+`npm run build`
+
+## Project Structure
+
+- `src/App.jsx` – Main application and game state
+- `src/components/` – Reusable React components
+- `src/utils/gameLogic.js` – Guess evaluation logic

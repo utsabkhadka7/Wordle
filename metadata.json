@@ -1,0 +1,6 @@
+{
+  "name": "Wordle",
+  "description": "A step-by-step Wordle word puzzle game built with React and Vite.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
